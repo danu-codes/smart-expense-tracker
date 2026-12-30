@@ -20,7 +20,7 @@ A lightweight, beginner-friendly desktop Expense Tracker built with Python and T
 
 1. **Clone the repository:**
    ```bash
-   git clone [https://github.com/danu-codes/smart-expense-tracker.git](https://github.com/danu-codes/smart-expense-tracker.git)
+   git clone https://github.com/danu-codes/smart-expense-tracker.git
    cd smart-expense-tracker
    ```
 
